@@ -1,0 +1,29 @@
+# dependencies and build output
+node_modules
+dist
+.vite
+*.local
+
+# Rust / Tauri
+src-tauri/target
+src-tauri/gen
+
+# local reference captures and working artifacts (not part of the product)
+uploads/
+artifacts/
+
+# editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*

@@ -1,0 +1,52 @@
+name: Feature request
+description: Propose a new capability or a meaningful improvement.
+title: "feat: "
+labels: ["type:feature", "needs:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check docs/PRD.md and docs/ISSUES.md first. If this maps to an existing requirement, reference its FR ID or OPR key.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or job to be done
+      description: Who has the problem, when does it happen, and why does it matter?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the user-visible behavior. Include alternatives you considered.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Canvas
+        - Design system & motion
+        - Agents
+        - GitHub sync
+        - Collaboration & cloud
+        - Desktop & offline
+        - Security & compliance
+        - Growth & docs
+    validations:
+      required: true
+  - type: input
+    id: refs
+    attributes:
+      label: Related requirements or issues
+      placeholder: FR-AGENT-03, OPR-011

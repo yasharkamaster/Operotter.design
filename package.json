@@ -1,0 +1,34 @@
+{
+  "name": "operotter-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1437",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "tauri": "tauri",
+    "smoke": "node scripts/smoke.mjs",
+    "verify:skills": "node scripts/verify-skills.mjs",
+    "issues:render": "node scripts/issues.mjs render",
+    "issues:verify": "node scripts/issues.mjs verify",
+    "issues:publish": "node scripts/issues.mjs publish"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.6",
+    "@fontsource-variable/jetbrains-mono": "^5.2.6",
+    "@tauri-apps/api": "^2.8.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.8.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright-core": "^1.52.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}
