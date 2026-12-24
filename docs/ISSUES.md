@@ -14,13 +14,13 @@
 
 | Milestone | Issues | Open | Closed | Not yet published |
 | --- | ---: | ---: | ---: | ---: |
-| [v0.2 — Canvas core](#milestone-1) | 8 | 0 | 0 | 8 |
-| [v0.3 — Agent runtime](#milestone-2) | 10 | 0 | 0 | 10 |
-| [v0.4 — Design systems & motion](#milestone-3) | 6 | 0 | 0 | 6 |
-| [v0.5 — GitHub sync](#milestone-4) | 6 | 0 | 0 | 6 |
-| [v0.6 — Collaboration & cloud](#milestone-5) | 5 | 0 | 0 | 5 |
-| [v1.0 — Launch readiness](#milestone-6) | 7 | 0 | 0 | 7 |
-| **Total** | **42** | **0** | **0** | **42** |
+| [v0.2 — Canvas core](#milestone-1) | 8 | 8 | 0 | 0 |
+| [v0.3 — Agent runtime](#milestone-2) | 10 | 10 | 0 | 0 |
+| [v0.4 — Design systems & motion](#milestone-3) | 6 | 6 | 0 | 0 |
+| [v0.5 — GitHub sync](#milestone-4) | 6 | 6 | 0 | 0 |
+| [v0.6 — Collaboration & cloud](#milestone-5) | 5 | 5 | 0 | 0 |
+| [v1.0 — Launch readiness](#milestone-6) | 7 | 7 | 0 | 0 |
+| **Total** | **42** | **42** | **0** | **0** |
 
 **By type:** 36 feature · 4 chore · 1 security · 1 docs
 
@@ -89,14 +89,14 @@ Replace the static preview with a real, local-first canvas editor: document sche
 
 | Key | Title | Type | Priority | GitHub |
 | --- | --- | --- | --- | --- |
-| `OPR-001` | [Infinite canvas viewport: pan, zoom, fit, and minimap](#opr-001) | `feature` | `P0` | — |
-| `OPR-002` | [Project document schema v1 with Yjs binding and migrations](#opr-002) | `feature` | `P0` | — |
-| `OPR-003` | [Scene graph, selection model, and layer tree synced to the document](#opr-003) | `feature` | `P0` | — |
-| `OPR-004` | [Direct manipulation: drag, resize, rotate, snap, align, and distribute](#opr-004) | `feature` | `P0` | — |
-| `OPR-005` | [Core authoring tools: frame, shape, pen, text, and code/embed](#opr-005) | `feature` | `P1` | — |
-| `OPR-006` | [Undo/redo history, autosave, and crash recovery](#opr-006) | `feature` | `P0` | — |
-| `OPR-007` | [Responsive breakpoints and layout constraints](#opr-007) | `feature` | `P1` | — |
-| `OPR-008` | [Canvas performance harness, benchmarks, and CI budget tests](#opr-008) | `chore` | `P1` | — |
+| `OPR-001` | [Infinite canvas viewport: pan, zoom, fit, and minimap](#opr-001) | `feature` | `P0` | [#1](https://github.com/yasharkamaster/Operotter.design/issues/1) (open) |
+| `OPR-002` | [Project document schema v1 with Yjs binding and migrations](#opr-002) | `feature` | `P0` | [#2](https://github.com/yasharkamaster/Operotter.design/issues/2) (open) |
+| `OPR-003` | [Scene graph, selection model, and layer tree synced to the document](#opr-003) | `feature` | `P0` | [#3](https://github.com/yasharkamaster/Operotter.design/issues/3) (open) |
+| `OPR-004` | [Direct manipulation: drag, resize, rotate, snap, align, and distribute](#opr-004) | `feature` | `P0` | [#4](https://github.com/yasharkamaster/Operotter.design/issues/4) (open) |
+| `OPR-005` | [Core authoring tools: frame, shape, pen, text, and code/embed](#opr-005) | `feature` | `P1` | [#5](https://github.com/yasharkamaster/Operotter.design/issues/5) (open) |
+| `OPR-006` | [Undo/redo history, autosave, and crash recovery](#opr-006) | `feature` | `P0` | [#6](https://github.com/yasharkamaster/Operotter.design/issues/6) (open) |
+| `OPR-007` | [Responsive breakpoints and layout constraints](#opr-007) | `feature` | `P1` | [#7](https://github.com/yasharkamaster/Operotter.design/issues/7) (open) |
+| `OPR-008` | [Canvas performance harness, benchmarks, and CI budget tests](#opr-008) | `chore` | `P1` | [#8](https://github.com/yasharkamaster/Operotter.design/issues/8) (open) |
 
 <a id="opr-001"></a>
 
@@ -104,7 +104,7 @@ Replace the static preview with a real, local-first canvas editor: document sche
 
 `type:feature` `area:canvas` `priority:P0` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#1](https://github.com/yasharkamaster/Operotter.design/issues/1) · state: `open`
 
 <!-- operotter-issue:OPR-001 -->
 
@@ -150,7 +150,7 @@ None. Recommended first issue for the milestone; informs OPR-004 and OPR-008.
 
 `type:feature` `area:canvas` `priority:P0` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#2](https://github.com/yasharkamaster/Operotter.design/issues/2) · state: `open`
 
 <!-- operotter-issue:OPR-002 -->
 
@@ -194,7 +194,7 @@ None. Blocks OPR-003, OPR-004, OPR-006, OPR-012, and OPR-031.
 
 `type:feature` `area:canvas` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#3](https://github.com/yasharkamaster/Operotter.design/issues/3) · state: `open`
 
 <!-- operotter-issue:OPR-003 -->
 
@@ -237,7 +237,7 @@ OPR-002 (document), OPR-001 (viewport coordinate helpers).
 
 `type:feature` `area:canvas` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#4](https://github.com/yasharkamaster/Operotter.design/issues/4) · state: `open`
 
 <!-- operotter-issue:OPR-004 -->
 
@@ -281,7 +281,7 @@ OPR-001 (viewport), OPR-002 (document), OPR-003 (selection and scene graph).
 
 `type:feature` `area:canvas` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#5](https://github.com/yasharkamaster/Operotter.design/issues/5) · state: `open`
 
 <!-- operotter-issue:OPR-005 -->
 
@@ -327,7 +327,7 @@ OPR-001, OPR-002, OPR-003, OPR-004.
 
 `type:feature` `area:canvas` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#6](https://github.com/yasharkamaster/Operotter.design/issues/6) · state: `open`
 
 <!-- operotter-issue:OPR-006 -->
 
@@ -371,7 +371,7 @@ OPR-002 (document schema, hashing, snapshots). Works alongside OPR-003 – OPR-0
 
 `type:feature` `area:canvas` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#7](https://github.com/yasharkamaster/Operotter.design/issues/7) · state: `open`
 
 <!-- operotter-issue:OPR-007 -->
 
@@ -415,7 +415,7 @@ OPR-002, OPR-003, OPR-004, OPR-005.
 
 `type:chore` `area:developer-experience` `priority:P1` `good first issue`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#8](https://github.com/yasharkamaster/Operotter.design/issues/8) · state: `open`
 
 <!-- operotter-issue:OPR-008 -->
 
@@ -463,16 +463,16 @@ Make agent runs real, durable, budgeted, and reversible: provider gateway, durab
 
 | Key | Title | Type | Priority | GitHub |
 | --- | --- | --- | --- | --- |
-| `OPR-009` | [Model provider gateway with BYO API keys and secure credential vault](#opr-009) | `feature` | `P0` | — |
-| `OPR-010` | [Durable agent sessions on Cloudflare Agents SDK + Durable Objects](#opr-010) | `feature` | `P0` | — |
-| `OPR-011` | [Multi-agent orchestration: planner, designer, and reviewer roles](#opr-011) | `feature` | `P0` | — |
-| `OPR-012` | [Canvas mutation protocol and reversible patch engine](#opr-012) | `feature` | `P0` | — |
-| `OPR-013` | [Agent context assembly: selection, page, tokens, history, and repo summary](#opr-013) | `feature` | `P1` | — |
-| `OPR-014` | [Streamed run progress with pause, cancel, resume, and reconnect in AgentPanel](#opr-014) | `feature` | `P0` | — |
-| `OPR-015` | [Design review and accessibility comment generation](#opr-015) | `feature` | `P1` | — |
-| `OPR-016` | [Prompt and eval regression harness](#opr-016) | `chore` | `P1` | — |
-| `OPR-017` | [Sandbox preview builds on Cloudflare Sandbox](#opr-017) | `feature` | `P1` | — |
-| `OPR-018` | [Usage metering, quotas, limits, and cost telemetry](#opr-018) | `feature` | `P1` | — |
+| `OPR-009` | [Model provider gateway with BYO API keys and secure credential vault](#opr-009) | `feature` | `P0` | [#9](https://github.com/yasharkamaster/Operotter.design/issues/9) (open) |
+| `OPR-010` | [Durable agent sessions on Cloudflare Agents SDK + Durable Objects](#opr-010) | `feature` | `P0` | [#10](https://github.com/yasharkamaster/Operotter.design/issues/10) (open) |
+| `OPR-011` | [Multi-agent orchestration: planner, designer, and reviewer roles](#opr-011) | `feature` | `P0` | [#11](https://github.com/yasharkamaster/Operotter.design/issues/11) (open) |
+| `OPR-012` | [Canvas mutation protocol and reversible patch engine](#opr-012) | `feature` | `P0` | [#12](https://github.com/yasharkamaster/Operotter.design/issues/12) (open) |
+| `OPR-013` | [Agent context assembly: selection, page, tokens, history, and repo summary](#opr-013) | `feature` | `P1` | [#13](https://github.com/yasharkamaster/Operotter.design/issues/13) (open) |
+| `OPR-014` | [Streamed run progress with pause, cancel, resume, and reconnect in AgentPanel](#opr-014) | `feature` | `P0` | [#14](https://github.com/yasharkamaster/Operotter.design/issues/14) (open) |
+| `OPR-015` | [Design review and accessibility comment generation](#opr-015) | `feature` | `P1` | [#15](https://github.com/yasharkamaster/Operotter.design/issues/15) (open) |
+| `OPR-016` | [Prompt and eval regression harness](#opr-016) | `chore` | `P1` | [#16](https://github.com/yasharkamaster/Operotter.design/issues/16) (open) |
+| `OPR-017` | [Sandbox preview builds on Cloudflare Sandbox](#opr-017) | `feature` | `P1` | [#17](https://github.com/yasharkamaster/Operotter.design/issues/17) (open) |
+| `OPR-018` | [Usage metering, quotas, limits, and cost telemetry](#opr-018) | `feature` | `P1` | [#18](https://github.com/yasharkamaster/Operotter.design/issues/18) (open) |
 
 <a id="opr-009"></a>
 
@@ -480,7 +480,7 @@ Make agent runs real, durable, budgeted, and reversible: provider gateway, durab
 
 `type:feature` `area:agents` `area:security` `area:cloud` `priority:P0` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#9](https://github.com/yasharkamaster/Operotter.design/issues/9) · state: `open`
 
 <!-- operotter-issue:OPR-009 -->
 
@@ -525,7 +525,7 @@ None for the gateway itself; OPR-010 consumes it. Needs a Cloudflare account/pro
 
 `type:feature` `area:agents` `area:cloud` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#10](https://github.com/yasharkamaster/Operotter.design/issues/10) · state: `open`
 
 <!-- operotter-issue:OPR-010 -->
 
@@ -571,7 +571,7 @@ OPR-009 (gateway for real models; fake adapter acceptable for initial tests).
 
 `type:feature` `area:agents` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#11](https://github.com/yasharkamaster/Operotter.design/issues/11) · state: `open`
 
 <!-- operotter-issue:OPR-011 -->
 
@@ -616,7 +616,7 @@ OPR-010 (durable run), OPR-012 (patch contract), OPR-013 (context).
 
 `type:feature` `area:agents` `area:canvas` `priority:P0` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#12](https://github.com/yasharkamaster/Operotter.design/issues/12) · state: `open`
 
 <!-- operotter-issue:OPR-012 -->
 
@@ -661,7 +661,7 @@ OPR-002 (document), OPR-003 (scene graph), OPR-010 (run storage for patches).
 
 `type:feature` `area:agents` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#13](https://github.com/yasharkamaster/Operotter.design/issues/13) · state: `open`
 
 <!-- operotter-issue:OPR-013 -->
 
@@ -705,7 +705,7 @@ OPR-010, OPR-011, OPR-012; OPR-019/020 enrich token/component context later; OPR
 
 `type:feature` `area:agents` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#14](https://github.com/yasharkamaster/Operotter.design/issues/14) · state: `open`
 
 <!-- operotter-issue:OPR-014 -->
 
@@ -750,7 +750,7 @@ OPR-010, OPR-011, OPR-012.
 
 `type:feature` `area:agents` `area:canvas` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#15](https://github.com/yasharkamaster/Operotter.design/issues/15) · state: `open`
 
 <!-- operotter-issue:OPR-015 -->
 
@@ -793,7 +793,7 @@ OPR-011, OPR-012, OPR-014; benefits from OPR-019 tokens (raw colors still checka
 
 `type:chore` `area:agents` `area:developer-experience` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#16](https://github.com/yasharkamaster/Operotter.design/issues/16) · state: `open`
 
 <!-- operotter-issue:OPR-016 -->
 
@@ -837,7 +837,7 @@ OPR-011, OPR-012, OPR-013. Can begin fixture design alongside OPR-011.
 
 `type:feature` `area:agents` `area:cloud` `priority:P1` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#17](https://github.com/yasharkamaster/Operotter.design/issues/17) · state: `open`
 
 <!-- operotter-issue:OPR-017 -->
 
@@ -882,7 +882,7 @@ OPR-010 infrastructure patterns; OPR-009 gateway is not required. Informs OPR-02
 
 `type:feature` `area:agents` `area:cloud` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#18](https://github.com/yasharkamaster/Operotter.design/issues/18) · state: `open`
 
 <!-- operotter-issue:OPR-018 -->
 
@@ -930,12 +930,12 @@ Bind design to tokens and components, and support motion authoring, preview, and
 
 | Key | Title | Type | Priority | GitHub |
 | --- | --- | --- | --- | --- |
-| `OPR-019` | [Design token store and token-bound style inspector](#opr-019) | `feature` | `P0` | — |
-| `OPR-020` | [Component library: components, instances, variants, and props](#opr-020) | `feature` | `P0` | — |
-| `OPR-021` | [Design system import and export (CSS variables, Tailwind, W3C JSON tokens)](#opr-021) | `feature` | `P1` | — |
-| `OPR-022` | [Motion inspector: timeline, easing, duration, and preview](#opr-022) | `feature` | `P0` | — |
-| `OPR-023` | [Agent-driven motion generation and refinement](#opr-023) | `feature` | `P1` | — |
-| `OPR-024` | [SVG/icon editor and glass/shader effect pipeline](#opr-024) | `feature` | `P2` | — |
+| `OPR-019` | [Design token store and token-bound style inspector](#opr-019) | `feature` | `P0` | [#19](https://github.com/yasharkamaster/Operotter.design/issues/19) (open) |
+| `OPR-020` | [Component library: components, instances, variants, and props](#opr-020) | `feature` | `P0` | [#20](https://github.com/yasharkamaster/Operotter.design/issues/20) (open) |
+| `OPR-021` | [Design system import and export (CSS variables, Tailwind, W3C JSON tokens)](#opr-021) | `feature` | `P1` | [#21](https://github.com/yasharkamaster/Operotter.design/issues/21) (open) |
+| `OPR-022` | [Motion inspector: timeline, easing, duration, and preview](#opr-022) | `feature` | `P0` | [#22](https://github.com/yasharkamaster/Operotter.design/issues/22) (open) |
+| `OPR-023` | [Agent-driven motion generation and refinement](#opr-023) | `feature` | `P1` | [#23](https://github.com/yasharkamaster/Operotter.design/issues/23) (open) |
+| `OPR-024` | [SVG/icon editor and glass/shader effect pipeline](#opr-024) | `feature` | `P2` | [#24](https://github.com/yasharkamaster/Operotter.design/issues/24) (open) |
 
 <a id="opr-019"></a>
 
@@ -943,7 +943,7 @@ Bind design to tokens and components, and support motion authoring, preview, and
 
 `type:feature` `area:design-system` `area:canvas` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#19](https://github.com/yasharkamaster/Operotter.design/issues/19) · state: `open`
 
 <!-- operotter-issue:OPR-019 -->
 
@@ -987,7 +987,7 @@ OPR-002, OPR-003, OPR-005; OPR-012 design-system checks consume token bindings.
 
 `type:feature` `area:design-system` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#20](https://github.com/yasharkamaster/Operotter.design/issues/20) · state: `open`
 
 <!-- operotter-issue:OPR-020 -->
 
@@ -1031,7 +1031,7 @@ OPR-002, OPR-003, OPR-005, OPR-019 (tokens in components).
 
 `type:feature` `area:design-system` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#21](https://github.com/yasharkamaster/Operotter.design/issues/21) · state: `open`
 
 <!-- operotter-issue:OPR-021 -->
 
@@ -1074,7 +1074,7 @@ OPR-019.
 
 `type:feature` `area:motion` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#22](https://github.com/yasharkamaster/Operotter.design/issues/22) · state: `open`
 
 <!-- operotter-issue:OPR-022 -->
 
@@ -1118,7 +1118,7 @@ OPR-002, OPR-003, OPR-005, OPR-012 (motion proposal ops).
 
 `type:feature` `area:motion` `area:agents` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#23](https://github.com/yasharkamaster/Operotter.design/issues/23) · state: `open`
 
 <!-- operotter-issue:OPR-023 -->
 
@@ -1161,7 +1161,7 @@ OPR-011, OPR-012, OPR-014, OPR-016, OPR-022; OPR-019 for motion token presets.
 
 `type:feature` `area:canvas` `area:design-system` `priority:P2`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#24](https://github.com/yasharkamaster/Operotter.design/issues/24) · state: `open`
 
 <!-- operotter-issue:OPR-024 -->
 
@@ -1210,12 +1210,12 @@ Connect canvas work to a real repository safely: GitHub App auth, repo indexing,
 
 | Key | Title | Type | Priority | GitHub |
 | --- | --- | --- | --- | --- |
-| `OPR-025` | [GitHub App authentication, installation, and repo/branch picker](#opr-025) | `feature` | `P0` | — |
-| `OPR-026` | [Repository indexing for pages, routes, components, and tokens](#opr-026) | `feature` | `P0` | — |
-| `OPR-027` | [Codegen pipeline: canvas patch to minimal source diff](#opr-027) | `feature` | `P0` | — |
-| `OPR-028` | [Draft PR flow with diff preview, check results, and idempotent creation](#opr-028) | `feature` | `P0` | — |
-| `OPR-029` | [Branch sync, conflict handling, and safe push rules](#opr-029) | `feature` | `P1` | — |
-| `OPR-030` | [Preview deployments and visual diff for deliveries](#opr-030) | `feature` | `P2` | — |
+| `OPR-025` | [GitHub App authentication, installation, and repo/branch picker](#opr-025) | `feature` | `P0` | [#25](https://github.com/yasharkamaster/Operotter.design/issues/25) (open) |
+| `OPR-026` | [Repository indexing for pages, routes, components, and tokens](#opr-026) | `feature` | `P0` | [#26](https://github.com/yasharkamaster/Operotter.design/issues/26) (open) |
+| `OPR-027` | [Codegen pipeline: canvas patch to minimal source diff](#opr-027) | `feature` | `P0` | [#27](https://github.com/yasharkamaster/Operotter.design/issues/27) (open) |
+| `OPR-028` | [Draft PR flow with diff preview, check results, and idempotent creation](#opr-028) | `feature` | `P0` | [#28](https://github.com/yasharkamaster/Operotter.design/issues/28) (open) |
+| `OPR-029` | [Branch sync, conflict handling, and safe push rules](#opr-029) | `feature` | `P1` | [#29](https://github.com/yasharkamaster/Operotter.design/issues/29) (open) |
+| `OPR-030` | [Preview deployments and visual diff for deliveries](#opr-030) | `feature` | `P2` | [#30](https://github.com/yasharkamaster/Operotter.design/issues/30) (open) |
 
 <a id="opr-025"></a>
 
@@ -1223,7 +1223,7 @@ Connect canvas work to a real repository safely: GitHub App auth, repo indexing,
 
 `type:feature` `area:github` `area:security` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#25](https://github.com/yasharkamaster/Operotter.design/issues/25) · state: `open`
 
 <!-- operotter-issue:OPR-025 -->
 
@@ -1267,7 +1267,7 @@ OPR-009 control-plane patterns, OPR-010 infrastructure; needs a test GitHub orga
 
 `type:feature` `area:github` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#26](https://github.com/yasharkamaster/Operotter.design/issues/26) · state: `open`
 
 <!-- operotter-issue:OPR-026 -->
 
@@ -1311,7 +1311,7 @@ OPR-017 (sandbox infra, if used), OPR-025 (GitHub App auth). Feeds OPR-013 (repo
 
 `type:feature` `area:github` `area:agents` `priority:P0` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#27](https://github.com/yasharkamaster/Operotter.design/issues/27) · state: `open`
 
 <!-- operotter-issue:OPR-027 -->
 
@@ -1357,7 +1357,7 @@ OPR-012 (patch/diff model), OPR-019/OPR-020 (tokens/components), OPR-022 (motion
 
 `type:feature` `area:github` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#28](https://github.com/yasharkamaster/Operotter.design/issues/28) · state: `open`
 
 <!-- operotter-issue:OPR-028 -->
 
@@ -1402,7 +1402,7 @@ OPR-025, OPR-026, OPR-027, OPR-017, OPR-012, OPR-014.
 
 `type:feature` `area:github` `area:security` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#29](https://github.com/yasharkamaster/Operotter.design/issues/29) · state: `open`
 
 <!-- operotter-issue:OPR-029 -->
 
@@ -1446,7 +1446,7 @@ OPR-025, OPR-027, OPR-028.
 
 `type:feature` `area:github` `area:cloud` `priority:P2`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#30](https://github.com/yasharkamaster/Operotter.design/issues/30) · state: `open`
 
 <!-- operotter-issue:OPR-030 -->
 
@@ -1494,11 +1494,11 @@ Make Operotter a multi-user product: realtime multiplayer, comments, share links
 
 | Key | Title | Type | Priority | GitHub |
 | --- | --- | --- | --- | --- |
-| `OPR-031` | [Realtime multiplayer and presence via Durable Objects + Yjs](#opr-031) | `feature` | `P0` | — |
-| `OPR-032` | [Comments, mentions, review mode, and notifications](#opr-032) | `feature` | `P1` | — |
-| `OPR-033` | [Share links, roles, and guest access](#opr-033) | `feature` | `P1` | — |
-| `OPR-034` | [Workspace tenancy, RBAC, and audit log](#opr-034) | `feature` | `P0` | — |
-| `OPR-035` | [Cloud project storage, asset pipeline in R2, and backups with restore drills](#opr-035) | `feature` | `P0` | — |
+| `OPR-031` | [Realtime multiplayer and presence via Durable Objects + Yjs](#opr-031) | `feature` | `P0` | [#31](https://github.com/yasharkamaster/Operotter.design/issues/31) (open) |
+| `OPR-032` | [Comments, mentions, review mode, and notifications](#opr-032) | `feature` | `P1` | [#32](https://github.com/yasharkamaster/Operotter.design/issues/32) (open) |
+| `OPR-033` | [Share links, roles, and guest access](#opr-033) | `feature` | `P1` | [#33](https://github.com/yasharkamaster/Operotter.design/issues/33) (open) |
+| `OPR-034` | [Workspace tenancy, RBAC, and audit log](#opr-034) | `feature` | `P0` | [#34](https://github.com/yasharkamaster/Operotter.design/issues/34) (open) |
+| `OPR-035` | [Cloud project storage, asset pipeline in R2, and backups with restore drills](#opr-035) | `feature` | `P0` | [#35](https://github.com/yasharkamaster/Operotter.design/issues/35) (open) |
 
 <a id="opr-031"></a>
 
@@ -1506,7 +1506,7 @@ Make Operotter a multi-user product: realtime multiplayer, comments, share links
 
 `type:feature` `area:collab` `area:cloud` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#31](https://github.com/yasharkamaster/Operotter.design/issues/31) · state: `open`
 
 <!-- operotter-issue:OPR-031 -->
 
@@ -1551,7 +1551,7 @@ OPR-002, OPR-010 (DO/Worker infrastructure), OPR-034 (auth/RBAC for membership c
 
 `type:feature` `area:collab` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#32](https://github.com/yasharkamaster/Operotter.design/issues/32) · state: `open`
 
 <!-- operotter-issue:OPR-032 -->
 
@@ -1595,7 +1595,7 @@ OPR-015 (comment model/heuristics), OPR-031 (realtime transport), OPR-034 (membe
 
 `type:feature` `area:collab` `area:security` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#33](https://github.com/yasharkamaster/Operotter.design/issues/33) · state: `open`
 
 <!-- operotter-issue:OPR-033 -->
 
@@ -1639,7 +1639,7 @@ OPR-031, OPR-034, OPR-035, OPR-032 (for comment-enabled links).
 
 `type:feature` `area:collab` `area:security` `area:cloud` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#34](https://github.com/yasharkamaster/Operotter.design/issues/34) · state: `open`
 
 <!-- operotter-issue:OPR-034 -->
 
@@ -1683,7 +1683,7 @@ Foundational — should start early in v0.6 alongside OPR-031/OPR-035. OPR-025 (
 
 `type:feature` `area:cloud` `area:collab` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#35](https://github.com/yasharkamaster/Operotter.design/issues/35) · state: `open`
 
 <!-- operotter-issue:OPR-035 -->
 
@@ -1731,13 +1731,13 @@ Harden, package, document, and launch: desktop packaging and auto-update, securi
 
 | Key | Title | Type | Priority | GitHub |
 | --- | --- | --- | --- | --- |
-| `OPR-036` | [Tauri packaging, auto-update, deep links, and offline queue](#opr-036) | `feature` | `P0` | — |
-| `OPR-037` | [Security hardening: secrets vault, CSP, SSRF, sandboxing, threat model, and license scan](#opr-037) | `security` | `P0` | — |
-| `OPR-038` | [Billing, plans, entitlements, and Pro upgrade](#opr-038) | `feature` | `P0` | — |
-| `OPR-039` | [Accessibility audit and full keyboard model](#opr-039) | `chore` | `P0` | — |
-| `OPR-040` | [Observability, SLOs, error reporting, analytics, and feature flags](#opr-040) | `chore` | `P1` | — |
-| `OPR-041` | [Figma import and export fidelity](#opr-041) | `feature` | `P1` | — |
-| `OPR-042` | [Launch website, onboarding, demo project, user docs, and project license decision](#opr-042) | `docs` | `P0` | — |
+| `OPR-036` | [Tauri packaging, auto-update, deep links, and offline queue](#opr-036) | `feature` | `P0` | [#36](https://github.com/yasharkamaster/Operotter.design/issues/36) (open) |
+| `OPR-037` | [Security hardening: secrets vault, CSP, SSRF, sandboxing, threat model, and license scan](#opr-037) | `security` | `P0` | [#37](https://github.com/yasharkamaster/Operotter.design/issues/37) (open) |
+| `OPR-038` | [Billing, plans, entitlements, and Pro upgrade](#opr-038) | `feature` | `P0` | [#38](https://github.com/yasharkamaster/Operotter.design/issues/38) (open) |
+| `OPR-039` | [Accessibility audit and full keyboard model](#opr-039) | `chore` | `P0` | [#39](https://github.com/yasharkamaster/Operotter.design/issues/39) (open) |
+| `OPR-040` | [Observability, SLOs, error reporting, analytics, and feature flags](#opr-040) | `chore` | `P1` | [#40](https://github.com/yasharkamaster/Operotter.design/issues/40) (open) |
+| `OPR-041` | [Figma import and export fidelity](#opr-041) | `feature` | `P1` | [#41](https://github.com/yasharkamaster/Operotter.design/issues/41) (open) |
+| `OPR-042` | [Launch website, onboarding, demo project, user docs, and project license decision](#opr-042) | `docs` | `P0` | [#42](https://github.com/yasharkamaster/Operotter.design/issues/42) (open) |
 
 <a id="opr-036"></a>
 
@@ -1745,7 +1745,7 @@ Harden, package, document, and launch: desktop packaging and auto-update, securi
 
 `type:feature` `area:desktop` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#36](https://github.com/yasharkamaster/Operotter.design/issues/36) · state: `open`
 
 <!-- operotter-issue:OPR-036 -->
 
@@ -1790,7 +1790,7 @@ OPR-006 (local persistence), OPR-031/OPR-035 (cloud sync), OPR-037 (CSP/security
 
 `type:security` `area:security` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#37](https://github.com/yasharkamaster/Operotter.design/issues/37) · state: `open`
 
 <!-- operotter-issue:OPR-037 -->
 
@@ -1835,7 +1835,7 @@ OPR-009, OPR-017, OPR-025, OPR-029, OPR-033, OPR-034, OPR-035, OPR-036.
 
 `type:feature` `area:growth` `area:cloud` `priority:P0` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#38](https://github.com/yasharkamaster/Operotter.design/issues/38) · state: `open`
 
 <!-- operotter-issue:OPR-038 -->
 
@@ -1880,7 +1880,7 @@ OPR-018 (usage), OPR-034 (workspaces/roles), OPR-035 (storage quotas).
 
 `type:chore` `area:canvas` `area:developer-experience` `priority:P0`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#39](https://github.com/yasharkamaster/Operotter.design/issues/39) · state: `open`
 
 <!-- operotter-issue:OPR-039 -->
 
@@ -1924,7 +1924,7 @@ OPR-014 (agent UI), OPR-022 (motion preview), OPR-033 (share pages), OPR-036 (de
 
 `type:chore` `area:cloud` `area:developer-experience` `priority:P1`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#40](https://github.com/yasharkamaster/Operotter.design/issues/40) · state: `open`
 
 <!-- operotter-issue:OPR-040 -->
 
@@ -1968,7 +1968,7 @@ OPR-010, OPR-031, OPR-035, OPR-036 (client reporting); coordinate with OPR-037 f
 
 `type:feature` `area:canvas` `area:design-system` `priority:P1` `needs:decision`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#41](https://github.com/yasharkamaster/Operotter.design/issues/41) · state: `open`
 
 <!-- operotter-issue:OPR-041 -->
 
@@ -2013,7 +2013,7 @@ OPR-019, OPR-020, OPR-022, OPR-024; benefits from OPR-005 tools complete.
 
 `type:docs` `area:growth` `area:docs` `priority:P0` `needs:decision` `good first issue`
 
-**GitHub:** not published yet — run `npm run issues:publish`.
+**GitHub:** [#42](https://github.com/yasharkamaster/Operotter.design/issues/42) · state: `open`
 
 <!-- operotter-issue:OPR-042 -->
 

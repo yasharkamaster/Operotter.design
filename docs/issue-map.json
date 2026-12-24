@@ -1,0 +1,300 @@
+{
+  "repo": "yasharkamaster/Operotter.design",
+  "issues": {
+    "OPR-001": {
+      "number": 1,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/1",
+      "state": "open",
+      "title": "Infinite canvas viewport: pan, zoom, fit, and minimap",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-002": {
+      "number": 2,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/2",
+      "state": "open",
+      "title": "Project document schema v1 with Yjs binding and migrations",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-003": {
+      "number": 3,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/3",
+      "state": "open",
+      "title": "Scene graph, selection model, and layer tree synced to the document",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-004": {
+      "number": 4,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/4",
+      "state": "open",
+      "title": "Direct manipulation: drag, resize, rotate, snap, align, and distribute",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-005": {
+      "number": 5,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/5",
+      "state": "open",
+      "title": "Core authoring tools: frame, shape, pen, text, and code/embed",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-006": {
+      "number": 6,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/6",
+      "state": "open",
+      "title": "Undo/redo history, autosave, and crash recovery",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-007": {
+      "number": 7,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/7",
+      "state": "open",
+      "title": "Responsive breakpoints and layout constraints",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-008": {
+      "number": 8,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/8",
+      "state": "open",
+      "title": "Canvas performance harness, benchmarks, and CI budget tests",
+      "milestone": "v0.2 — Canvas core"
+    },
+    "OPR-009": {
+      "number": 9,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/9",
+      "state": "open",
+      "title": "Model provider gateway with BYO API keys and secure credential vault",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-010": {
+      "number": 10,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/10",
+      "state": "open",
+      "title": "Durable agent sessions on Cloudflare Agents SDK + Durable Objects",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-011": {
+      "number": 11,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/11",
+      "state": "open",
+      "title": "Multi-agent orchestration: planner, designer, and reviewer roles",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-012": {
+      "number": 12,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/12",
+      "state": "open",
+      "title": "Canvas mutation protocol and reversible patch engine",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-013": {
+      "number": 13,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/13",
+      "state": "open",
+      "title": "Agent context assembly: selection, page, tokens, history, and repo summary",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-014": {
+      "number": 14,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/14",
+      "state": "open",
+      "title": "Streamed run progress with pause, cancel, resume, and reconnect in AgentPanel",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-015": {
+      "number": 15,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/15",
+      "state": "open",
+      "title": "Design review and accessibility comment generation",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-016": {
+      "number": 16,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/16",
+      "state": "open",
+      "title": "Prompt and eval regression harness",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-017": {
+      "number": 17,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/17",
+      "state": "open",
+      "title": "Sandbox preview builds on Cloudflare Sandbox",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-018": {
+      "number": 18,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/18",
+      "state": "open",
+      "title": "Usage metering, quotas, limits, and cost telemetry",
+      "milestone": "v0.3 — Agent runtime"
+    },
+    "OPR-019": {
+      "number": 19,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/19",
+      "state": "open",
+      "title": "Design token store and token-bound style inspector",
+      "milestone": "v0.4 — Design systems & motion"
+    },
+    "OPR-020": {
+      "number": 20,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/20",
+      "state": "open",
+      "title": "Component library: components, instances, variants, and props",
+      "milestone": "v0.4 — Design systems & motion"
+    },
+    "OPR-021": {
+      "number": 21,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/21",
+      "state": "open",
+      "title": "Design system import and export (CSS variables, Tailwind, W3C JSON tokens)",
+      "milestone": "v0.4 — Design systems & motion"
+    },
+    "OPR-022": {
+      "number": 22,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/22",
+      "state": "open",
+      "title": "Motion inspector: timeline, easing, duration, and preview",
+      "milestone": "v0.4 — Design systems & motion"
+    },
+    "OPR-023": {
+      "number": 23,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/23",
+      "state": "open",
+      "title": "Agent-driven motion generation and refinement",
+      "milestone": "v0.4 — Design systems & motion"
+    },
+    "OPR-024": {
+      "number": 24,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/24",
+      "state": "open",
+      "title": "SVG/icon editor and glass/shader effect pipeline",
+      "milestone": "v0.4 — Design systems & motion"
+    },
+    "OPR-025": {
+      "number": 25,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/25",
+      "state": "open",
+      "title": "GitHub App authentication, installation, and repo/branch picker",
+      "milestone": "v0.5 — GitHub sync"
+    },
+    "OPR-026": {
+      "number": 26,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/26",
+      "state": "open",
+      "title": "Repository indexing for pages, routes, components, and tokens",
+      "milestone": "v0.5 — GitHub sync"
+    },
+    "OPR-027": {
+      "number": 27,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/27",
+      "state": "open",
+      "title": "Codegen pipeline: canvas patch to minimal source diff",
+      "milestone": "v0.5 — GitHub sync"
+    },
+    "OPR-028": {
+      "number": 28,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/28",
+      "state": "open",
+      "title": "Draft PR flow with diff preview, check results, and idempotent creation",
+      "milestone": "v0.5 — GitHub sync"
+    },
+    "OPR-029": {
+      "number": 29,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/29",
+      "state": "open",
+      "title": "Branch sync, conflict handling, and safe push rules",
+      "milestone": "v0.5 — GitHub sync"
+    },
+    "OPR-030": {
+      "number": 30,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/30",
+      "state": "open",
+      "title": "Preview deployments and visual diff for deliveries",
+      "milestone": "v0.5 — GitHub sync"
+    },
+    "OPR-031": {
+      "number": 31,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/31",
+      "state": "open",
+      "title": "Realtime multiplayer and presence via Durable Objects + Yjs",
+      "milestone": "v0.6 — Collaboration & cloud"
+    },
+    "OPR-032": {
+      "number": 32,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/32",
+      "state": "open",
+      "title": "Comments, mentions, review mode, and notifications",
+      "milestone": "v0.6 — Collaboration & cloud"
+    },
+    "OPR-033": {
+      "number": 33,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/33",
+      "state": "open",
+      "title": "Share links, roles, and guest access",
+      "milestone": "v0.6 — Collaboration & cloud"
+    },
+    "OPR-034": {
+      "number": 34,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/34",
+      "state": "open",
+      "title": "Workspace tenancy, RBAC, and audit log",
+      "milestone": "v0.6 — Collaboration & cloud"
+    },
+    "OPR-035": {
+      "number": 35,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/35",
+      "state": "open",
+      "title": "Cloud project storage, asset pipeline in R2, and backups with restore drills",
+      "milestone": "v0.6 — Collaboration & cloud"
+    },
+    "OPR-036": {
+      "number": 36,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/36",
+      "state": "open",
+      "title": "Tauri packaging, auto-update, deep links, and offline queue",
+      "milestone": "v1.0 — Launch readiness"
+    },
+    "OPR-037": {
+      "number": 37,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/37",
+      "state": "open",
+      "title": "Security hardening: secrets vault, CSP, SSRF, sandboxing, threat model, and license scan",
+      "milestone": "v1.0 — Launch readiness"
+    },
+    "OPR-038": {
+      "number": 38,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/38",
+      "state": "open",
+      "title": "Billing, plans, entitlements, and Pro upgrade",
+      "milestone": "v1.0 — Launch readiness"
+    },
+    "OPR-039": {
+      "number": 39,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/39",
+      "state": "open",
+      "title": "Accessibility audit and full keyboard model",
+      "milestone": "v1.0 — Launch readiness"
+    },
+    "OPR-040": {
+      "number": 40,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/40",
+      "state": "open",
+      "title": "Observability, SLOs, error reporting, analytics, and feature flags",
+      "milestone": "v1.0 — Launch readiness"
+    },
+    "OPR-041": {
+      "number": 41,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/41",
+      "state": "open",
+      "title": "Figma import and export fidelity",
+      "milestone": "v1.0 — Launch readiness"
+    },
+    "OPR-042": {
+      "number": 42,
+      "url": "https://github.com/yasharkamaster/Operotter.design/issues/42",
+      "state": "open",
+      "title": "Launch website, onboarding, demo project, user docs, and project license decision",
+      "milestone": "v1.0 — Launch readiness"
+    }
+  },
+  "generatedAt": "2026-12-24T21:13:10.843Z"
+}
